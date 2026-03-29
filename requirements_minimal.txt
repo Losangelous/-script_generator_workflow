@@ -1,0 +1,7 @@
+# 簡化版依賴 - 適用於 Python 3.10-3.12
+google-genai>=1.0.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# 注意：streamlit 在 Python 3.14 上有相容性問題
+# 如需 GUI 版本，請使用 Python 3.10-3.12
